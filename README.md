@@ -10,6 +10,7 @@ Da pesquisa experimental no Instituto de Estudos Avançados (IEAv), trouxe o há
 | --- | --- | --- |
 | [**ETL de acidentes da PRF**](https://github.com/andrews-a-almeida/etl-acidentes-prf) | Pipeline com carga incremental, histórico de alterações e travas de qualidade, em três versões. Na primeira atualização real da base, investiguei e expliquei 6.410 novos, 7 alterados e 233 removidos, com os mesmos números no Oracle e no Databricks. | Oracle, PL/SQL, Python, Databricks, Delta Lake, Azure Data Factory |
 | [**Voos de Campo Grande no Salesforce**](https://github.com/andrews-a-almeida/voos-salesforce) | Voos da ANAC preparados em Python, carregados no Salesforce, consultados com SOQL e extraídos para o Oracle, com reconciliação em cada ponta. | Salesforce, SOQL, Salesforce CLI, Python, Oracle |
+| [**Crimes violentos letais em MS**](https://github.com/andrews-a-almeida/crimes-ms) | Painel com 6.009 ocorrências de 2015 a 2026, a partir de duas publicações da SEJUSP unidas e conferidas em Python. A taxa por 100 mil habitantes mostra a concentração dos casos na fronteira com o Paraguai, e a tabela de bairros mostra onde os casos se concentram em cada cidade. | Power BI, DAX, Power Query, Python, Pandas |
 
 ## Ferramentas
 
